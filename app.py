@@ -35,7 +35,7 @@ def xep_loai(diem):
     return "Trung bình"
   else:
     return "Yếu"
-df["""Xep_loai"] = df["Tong_ket"].apply(xep_loai)
+df["Xep_loai"] = df["Tong_ket"].apply(xep_loai)
 st.subheader("1. Bảng điểm sinh viên")
 st.dataframe(df, use_container_width=True)
 
